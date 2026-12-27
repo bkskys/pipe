@@ -2,7 +2,7 @@
   {
     "name": "红果短剧广告拦截",
     "upstream": "https://raw.githubusercontent.com/Tartarus2014/Loon-Script/refs/heads/master/Plugin/Block/hgdj.lpx",
-    "output": "红果短剧广告拦截.pmod",
+    "output": "HongGuo-AdBlock.pmod",
     "args": [
       "--strict",
       "--ignore-system"
@@ -11,7 +11,7 @@
   {
     "name": "YouTube增强",
     "upstream": "https://raw.githubusercontent.com/IBL3ND/module/refs/heads/main/Egern-YouTube.yaml",
-    "output": "YouTube增强.pmod",
+    "output": "YouTube-Enhanced.pmod",
     "args": [
       "--strict"
     ]
@@ -27,7 +27,7 @@
   {
     "name": "贴吧 Lite",
     "upstream": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.yaml",
-    "output": "贴吧Lite.pmod",
+    "output": "TiebaLite.pmod",
     "args": [
       "--strict"
     ]
