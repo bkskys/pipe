@@ -5,12 +5,12 @@
 export default {
   meta: {
     name: "AWAvenue Ads Rule",
-    desc: "Update time: 2026-12-26 14:10:00 UTC+8\nHomepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+    desc: "Update time: 2026-12-26 14:43:02 UTC+8 Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
     author: "TG-Twilight",
     category: "广告拦截",
     homepage: "https://awavenue.top",
     icon: "https://avatars.githubusercontent.com/u/121682528?s=144",
-    version: "2026.12.26",
+    version: "1.0.0",
   },
   configure(ctx) {
     ctx.rules([

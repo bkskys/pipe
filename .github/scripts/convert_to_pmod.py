@@ -953,7 +953,7 @@ def parse_meta(mod, meta_lines):
         if key == "name":
             mod.meta["name"] = value
         elif key in ("desc", "description"):
-            mod.meta["desc"] = value.replace("\\n", "\n")
+            mod.meta["desc"] = value.replace("\\n", " ")  # Pipe meta rejects newlines
         elif key == "author":
             # TG-Twilight[https://github.com/TG-Twilight] -> name only
             am = re.match(r"^(.*?)\s*\[(https?://[^\]]+)\]\s*$", value)
@@ -2417,6 +2417,7 @@ def emit_pmod(mod, version, source_desc):
         if mod.meta.get(field):
             meta[field] = mod.meta[field]
     meta["version"] = version
+    meta = {k: (v.replace("\n", " ").replace("\r", " ") if isinstance(v, str) else v) for k, v in meta.items()}
     out.append(f"  meta: {js_value(meta, 1)},")
 
     if mod.settings.order:
