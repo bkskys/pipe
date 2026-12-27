@@ -23,5 +23,13 @@
     "args": [
       "--strict"
     ]
+  },
+  {
+    "name": "贴吧 Lite",
+    "upstream": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.yaml",
+    "output": "贴吧Lite.pmod",
+    "args": [
+      "--strict"
+    ]
   }
 ]
